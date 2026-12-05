@@ -1,0 +1,33 @@
+/* eink-override.css - 墨水屏通用增强样式 */
+@page {
+  /* 页边距由命令行 --css 按设备动态注入 */
+}
+
+/* 墨水屏提升文字对比度，避免浅灰文字发虚 */
+html, body {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* 防止插图超出屏幕或被拦腰截断 */
+img, svg {
+  max-width: 100% !important;
+  max-height: 92vh !important;
+  height: auto;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+/* 标题不单独留在页尾 */
+h1, h2, h3, h4 {
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+/* 多看常见全屏图/图注防截断 */
+.duokan-image-single,
+.duokan-image-maintitle,
+figure {
+  break-inside: avoid;
+  page-break-inside: avoid;
+}

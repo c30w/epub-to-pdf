@@ -1,0 +1,22 @@
+# Node.js 依赖
+node_modules/
+vivliostyle/node_modules/
+
+# 转换输出与运行时临时文件
+out_vivliostyle/
+vivliostyle/fonts/
+vivliostyle/_tmp_fonts_*.css
+vivliostyle/eink-runtime.css
+*.epub
+*.pdf
+
+# 临时与系统文件
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / 编辑器
+.vscode/
+.idea/

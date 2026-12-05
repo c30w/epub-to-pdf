@@ -1,0 +1,88 @@
+/* eink-preserve.css - 最大程度保留原书精排与多字体（配合 --user-style 使用） */
+
+/* 1. 强制保留原书所有背景色、引用底纹、彩色卡片、渐变与阴影 */
+* {
+  -webkit-print-color-adjust: exact !important;
+  print-color-adjust: exact !important;
+}
+
+/* 2. 封面页（第1页）零边距满屏显示（若某本书无封面，可注释掉这3行） */
+@page :first {
+  margin: 0 !important;
+}
+
+/* 3. 墨水屏字体渲染锐度与连字/字距微调 */
+html, body {
+  text-rendering: optimizeLegibility;
+  font-kerning: normal;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 4. 仅做防溢出兜底（不加 !important，不破坏原书自定义的图文尺寸） */
+img, svg {
+  max-width: 100%;
+  max-height: 94vh;
+  height: auto;
+}
+h1, h2, h3, h4 {
+  break-after: avoid;
+}
+figure, .duokan-image-single, .duokan-image-maintitle {
+  break-inside: avoid;
+}
+
+/* ============================================================
+   5. 多看 / 常见精排私有字体名兜底映射
+   说明：因为通过 --user-style 加载，若原书已内嵌同名 @font-face，
+   原书内嵌字体依然绝对优先；仅当原书未内嵌时才自动回退到本机字体。
+   ============================================================ */
+
+/* 宋体 / 正文 */
+@font-face {
+  font-family: "DK-SONGTI";
+  src: local("FZShuSong-Z01S"), local("FZShuSong-Z01"), local("Source Han Serif SC"), local("Noto Serif CJK SC"), local("SimSun");
+}
+@font-face {
+  font-family: "DK-SERIF";
+  src: local("FZShuSong-Z01S"), local("Source Han Serif SC"), local("Noto Serif CJK SC"), local("SimSun");
+}
+@font-face {
+  font-family: "方正书宋";
+  src: local("FZShuSong-Z01S"), local("FZShuSong-Z01"), local("Source Han Serif SC"), local("SimSun");
+}
+
+/* 楷体 / 引文 / 诗词 */
+@font-face {
+  font-family: "DK-KAITI";
+  src: local("FZKai-Z03S"), local("FZKai-Z03"), local("LXGW WenKai"), local("KaiTi");
+}
+@font-face {
+  font-family: "方正楷体";
+  src: local("FZKai-Z03S"), local("FZKai-Z03"), local("LXGW WenKai"), local("KaiTi");
+}
+
+/* 仿宋 / 注释 / 书信 */
+@font-face {
+  font-family: "DK-FANGSONG";
+  src: local("FZFangSong-Z02S"), local("FZFangSong-Z02"), local("FangSong");
+}
+@font-face {
+  font-family: "方正仿宋";
+  src: local("FZFangSong-Z02S"), local("FZFangSong-Z02"), local("FangSong");
+}
+
+/* 黑体 / 标题 / 提示框 */
+@font-face {
+  font-family: "DK-HEITI";
+  src: local("FZLanTingHei-R-GBK"), local("Source Han Sans SC"), local("Noto Sans CJK SC"), local("Microsoft YaHei");
+}
+@font-face {
+  font-family: "DK-XIHEITI";
+  src: local("FZLanTingHei-L-GBK"), local("Source Han Sans SC Light"), local("Microsoft YaHei Light"), local("Microsoft YaHei");
+}
+
+/* 小标宋 / 主标题 */
+@font-face {
+  font-family: "DK-XIAOBIAOSONG";
+  src: local("FZXiaoBiaoSong-B05S"), local("FZXiaoBiaoSong-B05"), local("Source Han Serif SC SemiBold"), local("Source Han Serif SC Bold"), local("SimSun");
+}

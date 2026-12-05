@@ -1,0 +1,31 @@
+/* eink-base.css - 基础保护与默认正文（通过 --user-style 加载，不覆盖原书布局） */
+
+* {
+  -webkit-print-color-adjust: exact !important;
+  print-color-adjust: exact !important;
+}
+
+html, body {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-kerning: normal;
+  font-family: "EinkDefaultSong", serif;
+}
+
+img, svg {
+  max-width: 100% !important;
+  max-height: 92vh !important;
+  height: auto;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+h1, h2, h3, h4 {
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+figure, .duokan-image-single, .duokan-image-maintitle {
+  break-inside: avoid;
+  page-break-inside: avoid;
+}

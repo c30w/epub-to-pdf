@@ -1,0 +1,55 @@
+/* duokan-semantic.css - 多看语义兜底与精排保护（通过 --user-style 加载） */
+
+* {
+  -webkit-print-color-adjust: exact !important;
+  print-color-adjust: exact !important;
+}
+
+html, body {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-kerning: normal;
+  font-family: "DK-EINK-SONGTI", "DK-EINK-FALLBACK", serif;
+}
+
+/* 语义角色兜底（仅当原书未指定字体时生效） */
+h1, h2 {
+  font-family: "DK-EINK-HEITI", "DK-EINK-BIAOSONG", "DK-EINK-FALLBACK", sans-serif;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+h3, h4 {
+  font-family: "DK-EINK-BIAOSONG", "DK-EINK-HEITI", "DK-EINK-FALLBACK", serif;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+blockquote {
+  font-family: "DK-EINK-KAITI", "DK-EINK-SONGTI", "DK-EINK-FALLBACK", serif;
+}
+figcaption, .duokan-image-maintitle, .duokan-image-subtitle {
+  font-family: "DK-EINK-FANGSONG", "DK-EINK-XIHEITI", "DK-EINK-FALLBACK", serif;
+  font-size: 0.88em;
+}
+ol.duokan-footnote-content, aside[epub|type="footnote"] {
+  font-family: "DK-EINK-FANGSONG", "DK-EINK-SONGTI", "DK-EINK-FALLBACK", serif;
+  font-size: 0.85em;
+  border-top: 0.5pt solid #888;
+  margin-top: 1.2em;
+  padding-top: 0.6em;
+}
+code, pre {
+  font-family: "DK-EINK-XIHEITI", monospace;
+}
+
+/* 图片与图文框防跨页截断 */
+img, svg {
+  max-width: 100% !important;
+  max-height: 92vh !important;
+  height: auto;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+figure, .duokan-image-single, .duokan-image-maintitle {
+  break-inside: avoid;
+  page-break-inside: avoid;
+}

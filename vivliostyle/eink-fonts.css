@@ -1,0 +1,92 @@
+/* eink-fonts.css - 外部字体名精准映射（通过 --style 加载，覆盖失效的 res:/// 路径，基于 open-fonts 开源字库） */
+
+/* 0. 默认正文宋体（供无字体声明的书籍及正文兜底使用） */
+@font-face { font-family: "EinkDefaultSong";   src: url("./fonts/SourceHanSerifCN-Regular.otf") format("opentype"); }
+
+/* 1. 【宋体 / 正文类】-> SourceHanSerifCN-Regular.otf */
+@font-face { font-family: "zw";                src: url("./fonts/SourceHanSerifCN-Regular.otf") format("opentype"); }
+@font-face { font-family: "zw-himalaya";       src: url("./fonts/SourceHanSerifCN-Regular.otf") format("opentype"); }
+@font-face { font-family: "st";                src: url("./fonts/SourceHanSerifCN-Regular.otf") format("opentype"); }
+@font-face { font-family: "SongTi";            src: url("./fonts/SourceHanSerifCN-Regular.otf") format("opentype"); }
+@font-face { font-family: "STSong";            src: url("./fonts/SourceHanSerifCN-Regular.otf") format("opentype"); }
+@font-face { font-family: "Songti SC";         src: url("./fonts/SourceHanSerifCN-Regular.otf") format("opentype"); }
+@font-face { font-family: "DK-SONGTI";         src: url("./fonts/SourceHanSerifCN-Regular.otf") format("opentype"); }
+@font-face { font-family: "DK-SERIF";          src: url("./fonts/SourceHanSerifCN-Regular.otf") format("opentype"); }
+@font-face { font-family: "宋体";               src: url("./fonts/SourceHanSerifCN-Regular.otf") format("opentype"); }
+@font-face { font-family: "倉耳華新體";          src: url("./fonts/SourceHanSerifCN-Regular.otf") format("opentype"); }
+
+/* 西文 times：英文数字走 Times New Roman，中文走思源宋体 */
+@font-face {
+  font-family: "times";
+  src: local("Times New Roman");
+  unicode-range: U+0000-024F;
+}
+@font-face {
+  font-family: "times";
+  src: url("./fonts/SourceHanSerifCN-Regular.otf") format("opentype");
+  unicode-range: U+3000-303F, U+4E00-9FFF, U+FF00-FFEF;
+}
+
+/* 2. 【书宋 / 二级标题 h2 / 大标宋】-> SourceHanSerifCN-Bold.otf */
+@font-face { font-family: "STBShusong";        src: url("./fonts/SourceHanSerifCN-Bold.otf") format("opentype"); }
+@font-face { font-family: "FZShuSong-Z01";     src: url("./fonts/SourceHanSerifCN-Bold.otf") format("opentype"); }
+@font-face { font-family: "方正书宋";           src: url("./fonts/SourceHanSerifCN-Bold.otf") format("opentype"); }
+@font-face { font-family: "h2";                src: url("./fonts/SourceHanSerifCN-Bold.otf") format("opentype"); }
+@font-face { font-family: "h2 DaBiaoSong";     src: url("./fonts/SourceHanSerifCN-Bold.otf") format("opentype"); }
+@font-face { font-family: "方正大标宋_GBK";     src: url("./fonts/SourceHanSerifCN-Bold.otf") format("opentype"); }
+@font-face { font-family: "方正大标宋简体";     src: url("./fonts/SourceHanSerifCN-Bold.otf") format("opentype"); }
+
+/* 3. 【三级标题 h3 / 思源宋体 / 小标宋】-> SourceHanSerifCN-Bold.otf */
+@font-face { font-family: "h3";                src: url("./fonts/SourceHanSerifCN-Bold.otf") format("opentype"); }
+@font-face { font-family: "h3 HuaLi";          src: url("./fonts/SourceHanSerifCN-Bold.otf") format("opentype"); }
+@font-face { font-family: "方正华隶_GBK";       src: url("./fonts/SourceHanSerifCN-Bold.otf") format("opentype"); }
+@font-face { font-family: "FZXiaoBiaoSong-B05";src: url("./fonts/SourceHanSerifCN-Bold.otf") format("opentype"); }
+@font-face { font-family: "DK-XIAOBIAOSONG";   src: url("./fonts/SourceHanSerifCN-Bold.otf") format("opentype"); }
+
+/* 4. 【黑体 / 苹方 / 一级标题 h1】-> SourceHanSansCN-Medium.otf */
+@font-face { font-family: "PingFang SC";       src: url("./fonts/SourceHanSansCN-Medium.otf") format("opentype"); }
+@font-face { font-family: "h1";                src: url("./fonts/SourceHanSansCN-Medium.otf") format("opentype"); }
+@font-face { font-family: "h1 TeHeiChang";     src: url("./fonts/SourceHanSansCN-Medium.otf") format("opentype"); }
+@font-face { font-family: "方正兰亭特黑长_GBK"; src: url("./fonts/SourceHanSansCN-Medium.otf") format("opentype"); }
+@font-face { font-family: "方正兰亭特黑长简体"; src: url("./fonts/SourceHanSansCN-Medium.otf") format("opentype"); }
+@font-face { font-family: "ht";                src: url("./fonts/SourceHanSansCN-Medium.otf") format("opentype"); }
+@font-face { font-family: "HeiTi";             src: url("./fonts/SourceHanSansCN-Medium.otf") format("opentype"); }
+@font-face { font-family: "STHeiti";           src: url("./fonts/SourceHanSansCN-Medium.otf") format("opentype"); }
+@font-face { font-family: "Heiti SC";          src: url("./fonts/SourceHanSansCN-Medium.otf") format("opentype"); }
+@font-face { font-family: "DK-HEITI";          src: url("./fonts/SourceHanSansCN-Medium.otf") format("opentype"); }
+@font-face { font-family: "lanting";           src: url("./fonts/SourceHanSansCN-Medium.otf") format("opentype"); }
+@font-face { font-family: "FZLanTingHei-R-GBK";src: url("./fonts/SourceHanSansCN-Medium.otf") format("opentype"); }
+@font-face { font-family: "黑体";               src: url("./fonts/SourceHanSansCN-Medium.otf") format("opentype"); }
+
+/* 5. 【细黑 / 英黑 / 代码】-> SourceHanSansCN-Light.otf */
+@font-face { font-family: "MYing Hei S";       src: url("./fonts/SourceHanSansCN-Light.otf") format("opentype"); }
+@font-face { font-family: "MYing Hei T";       src: url("./fonts/SourceHanSansCN-Light.otf") format("opentype"); }
+@font-face { font-family: "DK-XIHEITI";        src: url("./fonts/SourceHanSansCN-Light.otf") format("opentype"); }
+@font-face { font-family: "DK-CODE";           src: url("./fonts/SourceHanSansCN-Light.otf") format("opentype"); }
+@font-face { font-family: "xihei";             src: url("./fonts/SourceHanSansCN-Light.otf") format("opentype"); }
+@font-face { font-family: "细黑体";             src: url("./fonts/SourceHanSansCN-Light.otf") format("opentype"); }
+
+/* 6. 【楷体 / 诗词 / 引文】-> LXGWWenKai-Regular.ttf */
+@font-face { font-family: "kt";                src: url("./fonts/LXGWWenKai-Regular.ttf") format("truetype"); }
+@font-face { font-family: "ktpy";              src: url("./fonts/LXGWWenKai-Regular.ttf") format("truetype"); }
+@font-face { font-family: "KaiTi";             src: url("./fonts/LXGWWenKai-Regular.ttf") format("truetype"); }
+@font-face { font-family: "KaiTiPinYin";       src: url("./fonts/LXGWWenKai-Regular.ttf") format("truetype"); }
+@font-face { font-family: "STKaiti";           src: url("./fonts/LXGWWenKai-Regular.ttf") format("truetype"); }
+@font-face { font-family: "FZKai-Z03";         src: url("./fonts/LXGWWenKai-Regular.ttf") format("truetype"); }
+@font-face { font-family: "DK-KAITI";          src: url("./fonts/LXGWWenKai-Regular.ttf") format("truetype"); }
+@font-face { font-family: "楷体";               src: url("./fonts/LXGWWenKai-Regular.ttf") format("truetype"); }
+@font-face { font-family: "楷体_gb2312";        src: url("./fonts/LXGWWenKai-Regular.ttf") format("truetype"); }
+
+/* 7. 【圆体】-> jf-openhuninn-2.1.ttf */
+@font-face { font-family: "yt";                src: url("./fonts/jf-openhuninn-2.1.ttf") format("truetype"); }
+@font-face { font-family: "YouYuan";           src: url("./fonts/jf-openhuninn-2.1.ttf") format("truetype"); }
+@font-face { font-family: "圆体";               src: url("./fonts/jf-openhuninn-2.1.ttf") format("truetype"); }
+
+/* 8. 【仿宋 / 注释 / 书信】-> ZhuqueFangsong-Regular.ttf */
+@font-face { font-family: "fs";                src: url("./fonts/ZhuqueFangsong-Regular.ttf") format("truetype"); }
+@font-face { font-family: "fangsong";          src: url("./fonts/ZhuqueFangsong-Regular.ttf") format("truetype"); }
+@font-face { font-family: "FangSong";          src: url("./fonts/ZhuqueFangsong-Regular.ttf") format("truetype"); }
+@font-face { font-family: "FZFangSong-Z02";    src: url("./fonts/ZhuqueFangsong-Regular.ttf") format("truetype"); }
+@font-face { font-family: "DK-FANGSONG";       src: url("./fonts/ZhuqueFangsong-Regular.ttf") format("truetype"); }
+@font-face { font-family: "仿宋";               src: url("./fonts/ZhuqueFangsong-Regular.ttf") format("truetype"); }
+@font-face { font-family: "仿宋_gb2312";        src: url("./fonts/ZhuqueFangsong-Regular.ttf") format("truetype"); }
